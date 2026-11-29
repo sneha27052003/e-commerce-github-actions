@@ -1,0 +1,13 @@
+name: "Hello Workflow"
+
+on:
+ push: 
+  
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello
+        run: echo "Hello Dosto"
+        
