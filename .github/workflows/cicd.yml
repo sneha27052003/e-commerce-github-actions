@@ -1,4 +1,4 @@
-name: cicd Demo
+name: CICD Demo
 
 on:
  push:
