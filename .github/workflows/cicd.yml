@@ -1,0 +1,35 @@
+name: cicd Demo
+
+on:
+ push:
+
+jobs:
+ code:
+   runs-on: ubuntu-latest
+   steps:
+     - name: Clone the code
+       run: echo "Code cloned"
+
+ build:
+  needs: code
+  runs-on: ubuntu-latest
+  steps:
+    - name: Build the Code
+      run: echo "Code built"
+ 
+ test:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+     - name: Test the code
+       run: echo "Code Tested"
+
+ Deploy:
+    needs: [code,build,test]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy the Code
+        run: echo "Code Deployed"
+
+     
+    
